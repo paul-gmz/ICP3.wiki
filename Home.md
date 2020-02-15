@@ -24,10 +24,10 @@ as (x, y, z)
 I ran the command to execute jar file to run mapReduce. It successfully completed. 
 ![](https://github.com/paul-gmz/ICP3/blob/master/documentation/successful.PNG)
 ### Output
-*Output in Hue
+* Output in Hue
 ![](https://github.com/paul-gmz/ICP3/blob/master/documentation/HueOutput.PNG)
 # Limitation/Issues:
-I haven't run into any issues while executing the mapReduce problem.However, it was difficult to grasp what the map and reduce classes was doing at first but after few tries and doing it in paper it made sense.
+I haven't run into any issues while executing the mapReduce problem. However, it was difficult to grasp what the map and reduce classes was doing at first but after a few tries and doing it in paper it all made sense.
 
 # References:
 https://lendap.wordpress.com/2015/02/16/matrix-multiplication-with-mapreduce/
