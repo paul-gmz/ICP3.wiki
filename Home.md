@@ -9,8 +9,8 @@ There are two input files M and N. They have text values like " M,0,0,10.0" & " 
 ![](https://github.com/paul-gmz/ICP3/blob/master/documentation/mainClass.PNG)
 Main class expects two arguments, one for input directory which has M and N files and the other Output directory where it saves the results of map reduce. It also configures maximum values for m, n and p. It then executes map and reduce class and saves the results into output directory.
 * Mapper
-Mapper 1st sets the value of m and p from the configuration that we set up in main class. It reads one line from the file M and N. It then splits by comma delimiter (input-> M,0,0,10.0 | output-> ["M","0", "0", "10.0"]). 
 ![](https://github.com/paul-gmz/ICP3/blob/master/documentation/Map1.PNG)
+Mapper 1st sets the value of m and p from the configuration that we set up in main class. It reads one line from the file M and N. It then splits by comma delimiter (input-> M,0,0,10.0 | output-> ["M","0", "0", "10.0"]). 
 ![](https://github.com/paul-gmz/ICP3/blob/master/documentation/map2.PNG)
 If the first value is M meaning it's a line from M file, it goes through a loop from k=0 until k<p(1000). It sets the key as (i, k) where i is the 2nd value from the line and k is increasing as we go through the loop. It sets the value as (M, j, Mij) where M is matrix name (1st value of the line), j is 3rd value of the line and Mij is 4th value. And it does that for all the line of M files. If the first value is N meaning it's line from N file, it goes through a loop from i=0 until i<m(1000). It sets the key as (i, K) where K is the 3rd value from the line and i is increasing as we go through the loop. It sets the value as (N, j, Njk) where N is matrix name (1st value of the line), j is 2nd value of the line and Njk is 4th value. And it does that for all the line of N files.
 *Reduce
