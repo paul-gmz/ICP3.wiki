@@ -18,8 +18,8 @@ If the first value is M meaning it's a line from M file, it goes through a loop 
 Sort and shuffles happens before reducer comes into play.
 ![](https://github.com/paul-gmz/ICP3/blob/master/documentation/reduce2.PNG)
 Reduce class reads the maps output  as key and values. It splits the values by comma delimiter, for example (value- > (M,j,Mij), splittedArray -> [M, j, Mij]). It creates 2 HashMaps hashA and hashB. It loops through values and if the 1st value of splittedArray is M, it puts in hashA as (2ndValue, 3rdValue)(j, Mij). If the 1st value of splittedArray is N, it puts in hashB. As haspMap does not allow duplicates keys, so not all of them gets put in the hashA ans hashB. It goes though a loop from j=0 until j<n(100). If a hashA contains j, it gets the value or sets m_ij to 0, same with n_jk. and multiply the m_ij and n_jk into result and keep doing it and adding result. if result not equal to 0, it write the out put as (key from mapper with 2 values) and result 
-(x, y, z)
-*Commands to run Mapreduce. 
+as (x, y, z)
+* Commands to run Mapreduce. 
 ![](https://github.com/paul-gmz/ICP3/blob/master/documentation/runningMap.PNG)
 I ran the command to execute jar file to run mapReduce. It successfully completed. 
 ![](https://github.com/paul-gmz/ICP3/blob/master/documentation/successful.PNG)
