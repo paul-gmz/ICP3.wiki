@@ -8,7 +8,7 @@ There are two input files M and N. They have text values like " M,0,0,10.0" & " 
 * Main class
 ![](https://github.com/paul-gmz/ICP3/blob/master/documentation/mainClass.PNG)
 Main class expects two arguments, one for input directory which has M and N files and the other Output directory where it saves the results of map reduce. It also configures maximum values for m, n and p. It then executes map and reduce class and saves the results into output directory.
-*Mapper
+* Mapper
 Mapper 1st sets the value of m and p from the configuration that we set up in main class. It reads one line from the file M and N. It then splits by comma delimiter (input-> M,0,0,10.0 | output-> ["M","0", "0", "10.0"]). 
 ![](https://github.com/paul-gmz/ICP3/blob/master/documentation/Map1.PNG)
 ![](https://github.com/paul-gmz/ICP3/blob/master/documentation/map2.PNG)
